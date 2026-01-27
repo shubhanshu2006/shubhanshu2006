@@ -29,7 +29,7 @@ I focus on building scalable, maintainable applications with clean architecture 
 
 ---
 
-## 🚀 Project
+## 🚀 Projects
 
 ### 🎬 Video Tube — Full-Stack Video Streaming Platform
 
@@ -50,6 +50,30 @@ A YouTube-like video streaming platform focused on real-world features, scalabil
 React · Node.js · Express.js · MongoDB · Tailwind CSS · TypeScript  
 
 🔗 **Live Demo:** https://video-tube-self.vercel.app/
+
+---
+
+### 🔗 LinkDrop — Secure File Sharing Platform
+
+![Auth](https://img.shields.io/badge/Auth-JWT-black?style=flat-square)
+![Storage](https://img.shields.io/badge/Storage-Supabase-black?style=flat-square)
+![Security](https://img.shields.io/badge/Security-Access_Expiry-black?style=flat-square)
+![API](https://img.shields.io/badge/Architecture-REST_API-black?style=flat-square)
+
+A secure file-sharing platform that allows users to upload files and share them via time-limited, access-controlled links.
+
+**Key Features**
+- 🔐 JWT-based authentication and protected routes  
+- ⏳ Shareable links with expiration control  
+- 📁 Secure file uploads using Supabase Storage  
+- 🛡️ Access validation and download restrictions  
+- 🎨 Clean, responsive UI with smooth UX  
+
+**Tech Stack**  
+React · Node.js · Express.js · Supabase · MongoDB · Tailwind CSS · TypeScript  
+
+🔗 **Live Demo:** https://link-drop-delta.vercel.app/
+
 
 ---
 
