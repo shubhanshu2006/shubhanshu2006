@@ -31,25 +31,26 @@ I focus on building scalable, maintainable applications with clean architecture 
 
 ## 🚀 Projects
 
-### 🎬 Video Tube — Full-Stack Video Streaming Platform
+### 💼 CareerForge — Career Operating System for Students & Job Seekers
 
-![Auth](https://img.shields.io/badge/Auth-JWT-black?style=flat-square)
-![Uploads](https://img.shields.io/badge/Video_Uploads-Enabled-black?style=flat-square)
-![UI](https://img.shields.io/badge/UI-Responsive-black?style=flat-square)
-![API](https://img.shields.io/badge/Architecture-REST_API-black?style=flat-square)
+![Discovery](https://img.shields.io/badge/Early_Job_Discovery-500+_Sources-black?style=flat-square)
+![Tracking](https://img.shields.io/badge/Application_Tracking-End--to--End-black?style=flat-square)
+![Alerts](https://img.shields.io/badge/Alerts-Email_&_Realtime-black?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-Scalable_Backend-black?style=flat-square)
 
-A YouTube-like video streaming platform focused on real-world features, scalability, and clean architecture.
+A full-stack Career Operating System that helps students discover opportunities before they reach traditional job boards, manage applications, and track their job search journey from a single dashboard.
 
 **Key Features**
-- 🔐 JWT-based authentication with protected routes  
-- 📤 Video uploads, user channels, and playlists  
-- 🎨 Responsive UI with smooth animations  
-- 🧩 Modular backend with RESTful APIs  
+- ⚡ Discovers jobs from 500+ company career pages and hiring sources in near real-time
+- 🎯 Personalized job recommendations based on skills, role preferences, and location
+- 📋 End-to-end application tracking from Saved → Applied → Interview → Offer
+- 🔔 Instant email notifications for newly matched opportunities
+- 📊 Interview notes, job bookmarks, and analytics dashboard for progress tracking
 
 **Tech Stack**  
-React · Node.js · Express.js · MongoDB · Tailwind CSS · TypeScript  
+Next.js · React · TypeScript · Node.js · Express.js · PostgreSQL · Prisma · Redis · BullMQ · Clerk · Playwright · Brevo
 
-🔗 **Live Demo:** https://video-tube-self.vercel.app/
+🔗 **Live Demo:** https://career-forge-gamma.vercel.app/
 
 ---
 
